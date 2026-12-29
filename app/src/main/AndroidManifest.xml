@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.iangabrielsanchez.aaclimatebridge"
+    android:versionCode="1" android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="22" android:targetSdkVersion="22" />
+    <application android:label="AA Climate Bridge" android:allowBackup="false">
+        <service android:name=".ClimateBridgeService" android:exported="true">
+            <intent-filter>
+                <action android:name="com.iangabrielsanchez.aaclimatebridge.CLIMATE_BRIDGE" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
